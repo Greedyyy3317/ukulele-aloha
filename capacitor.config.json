@@ -1,0 +1,6 @@
+{
+  "appId": "fr.ukulele.aloha",
+  "appName": "Ukulélé Aloha",
+  "webDir": "www",
+  "android": { "backgroundColor": "#1b2a5a" }
+}
